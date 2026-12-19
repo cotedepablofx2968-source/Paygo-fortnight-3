@@ -106,7 +106,7 @@ export default function PaymentPage() {
 
             <div>
               <p className="text-gray-700 mb-1">Account Name</p>
-              <p className="font-bold">Taiwo Precious</p>
+              <p className="font-bold">Taiwo Precious Arowojolu</p>
             </div>
           </div>
 
