@@ -116,7 +116,7 @@ export default function UpgradePaymentPage() {
               <p className="text-gray-700 mb-1 text-sm flex items-center gap-1">
                 <span>🚹</span> Account Name
               </p>
-              <p className="font-bold">Taiwo Precious</p>
+              <p className="font-bold">Taiwo Precious Arowojolu</p>
             </div>
           </div>
 
